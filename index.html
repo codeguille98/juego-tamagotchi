@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tamagotchi</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen bg-linear-to-br from-pink-100 via-purple-100 to-blue-100 flex items-center justify-center p-8">
+
+  <div class="bg-white/70 backdrop-blur-xl shadow-2xl rounded-[40px] p-10 w-full max-w-5xl border border-white/40">
+
+    <div class="flex flex-col lg:flex-row items-center gap-12">
+
+      
+      <div class="flex flex-col items-center gap-4">
+
+        <div class="bg-white rounded-[35px] p-6 shadow-xl border border-gray-200">
+          <img 
+            src="tamagotchi.png"
+            class="w-72 drop-shadow-2xl hover:scale-105 transition-all duration-300"
+          />
+        </div>
+
+        <h1 class="text-4xl font-black text-gray-800 tracking-wide">
+          Patoso
+        </h1>
+
+      </div>
+
+      
+      <div class="flex-1 w-full flex flex-col gap-8">
+
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+          <div class="bg-white rounded-2xl p-5 shadow-lg flex items-center justify-between">
+            <p class="font-bold text-red-500 text-lg">❤️ Salud</p>
+            <span id="salud" class="text-2xl tracking-wider"></span>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 shadow-lg flex items-center justify-between">
+            <p class="font-bold text-yellow-500 text-lg">😄 Felicidad</p>
+            <span id="felicidad" class="text-2xl tracking-wider"></span>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 shadow-lg flex items-center justify-between">
+            <p class="font-bold text-cyan-500 text-lg">🛁 Limpieza</p>
+            <span id="limpieza" class="text-2xl tracking-wider"></span>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 shadow-lg flex items-center justify-between">
+            <p class="font-bold text-purple-500 text-lg">⚡ Energía</p>
+            <span id="energia" class="text-2xl tracking-wider"></span>
+          </div>
+
+        </div>
+
+        
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+
+          <button id="btn-shower"  
+            class="bg-cyan-400 hover:bg-cyan-500 active:scale-95 text-white font-bold py-4 rounded-2xl shadow-lg transition-all duration-200 cursor-pointer">
+            🛁 Duchar
+          </button>
+
+          <button id="btn-food"  
+            class="bg-orange-400 hover:bg-orange-500 active:scale-95 text-white font-bold py-4 rounded-2xl shadow-lg transition-all duration-200 cursor-pointer">
+            🍔 Alimentar
+          </button>
+
+          <button id="btn-play"  
+            class="bg-pink-400 hover:bg-pink-500 active:scale-95 text-white font-bold py-4 rounded-2xl shadow-lg transition-all duration-200 cursor-pointer">
+            🎮 Jugar
+          </button>
+
+          <button id="btn-sleep"  
+            class="bg-indigo-400 hover:bg-indigo-500 active:scale-95 text-white font-bold py-4 rounded-2xl shadow-lg transition-all duration-200 cursor-pointer">
+            🌙 Dormir
+          </button>
+
+          <button id="btn-reprimand"  
+            class="bg-red-400 hover:bg-red-500 active:scale-95 text-white font-bold py-4 rounded-2xl shadow-lg transition-all duration-200 cursor-pointer">
+            😠 Reprender
+          </button>
+
+          <button id="btn-stroke"  
+            class="bg-emerald-400 hover:bg-emerald-500 active:scale-95 text-white font-bold py-4 rounded-2xl shadow-lg transition-all duration-200 cursor-pointer">
+            🤗 Acariciar
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+  <script src="./js/claseTamagotchi.js"></script>
+  <script src="./js/tamagotchi.js"></script>
+  <script src="./js/app.js"></script>
+
+</body>
+</html>
